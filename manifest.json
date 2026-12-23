@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "Video flotante PiP",
+  "description": "Detecta el video de la página y lo abre en una ventana flotante siempre visible.",
+  "version": "1.0.0",
+  "minimum_chrome_version": "102",
+  "permissions": ["scripting"],
+  "host_permissions": ["<all_urls>"],
+  "background": { "service_worker": "background.js" },
+  "action": { "default_title": "Abrir video en ventana flotante" }
+}
